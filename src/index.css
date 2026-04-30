@@ -1,0 +1,32 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #F5F4F1;
+  --card: #FFFFFF;
+  --surface: #F1F0EC;
+  --border: rgba(0,0,0,0.10);
+  --border-strong: rgba(0,0,0,0.20);
+  --text-primary: #1A1917;
+  --text-muted: #6B6A66;
+  --text-subtle: #9B9A96;
+  --bg-success: #EAF3DE;
+  --text-success: #27500A;
+  --bg-warning: #FAEEDA;
+  --text-warning: #633806;
+  --bg-danger: #FCEBEB;
+  --text-danger: #791F1F;
+  --bg-info: #E6F1FB;
+  --text-info: #0C447C;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-size: 13px;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 3px; }
